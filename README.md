@@ -18,6 +18,8 @@
 
 WaveCheck is a forensic audio quality analyzer for Windows. It decodes a file in pure Rust (no FFmpeg), measures it to broadcast spec, and tells you at a glance whether it's a genuine master or an upscaled fake. Spectral-cutoff-vs-Nyquist detection exposes MP3s renamed to FLAC; ITU-R BS.1770-4 / EBU R128 loudness, 4× oversampled true-peak, bit-depth utilisation, stereo correlation, and an STFT spectrogram fill in the full forensic picture. Scan a whole library in parallel, sort and search the results, then triage with rubber-band select and bulk move / delete. Everything runs 100% offline — your audio never leaves the machine, and analysis never modifies a file.
 
+[![Watch on YouTube](https://img.youtube.com/vi/9rsL8NZ600Q/hqdefault.jpg)](https://www.youtube.com/watch?v=9rsL8NZ600Q)
+
 ## Features
 
 Packed with research-grade DSP. Here are the highlights.
