@@ -2,7 +2,7 @@
 <h1 align="center">WaveCheck</h1>
 <p align="center"><b>Catches fake lossless. Research-grade, fully offline.</b></p>
 <p align="center">Audio Quality Analyzer · Windows 10/11 · x64 · ~7 MB · Free for personal use</p>
-<p align="center"><a href="https://github.com/tapatchUSA/WaveCheck/releases/latest"><b>⬇ Download WaveCheck 1.0.8</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/wavecheck/">tapatch.com/tools/wavecheck</a></p>
+<p align="center"><a href="https://github.com/tapatchUSA/WaveCheck/releases/latest"><b>⬇ Download WaveCheck 1.0.9</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/wavecheck/">tapatch.com/tools/wavecheck</a></p>
 
 <p align="center">
 <img src="screenshots/wavecheck-v1.0.6-fake-lossless.png" alt="WaveCheck — A FLAC made from an MP3 gets the verdict Fake lossless"><br>
@@ -52,16 +52,18 @@ No network, no telemetry, no uploads. Analysis opens every file read-only and th
 
 - Patent-encumbered and niche formats with no production-quality pure-Rust decoder are detected and reported rather than guessed at — WMA, Musepack, Monkey's Audio (APE), TTA, WavPack, MPEG-4 ALS, and DST-compressed DSD. Transcode those to FLAC or WAV to analyze them. DSD (.dsf / .dff) decoding is verified against generated test signals; sanity-check the first few real files against a known-good source.
 
-## What's new in 1.0.8
+## What's new in 1.0.9
 
-- Now opens in virtual machines, Remote Desktop and on PCs without a graphics driver: it switches to Direct3D 12 when OpenGL doesn't work
-- If the window still can't open, a message says why instead of the app closing without a word
+- Same font and text sizes as the other TAPATCH apps, so most text is a little bigger
+- New UI size in Settings → Size and window: text, buttons and panels get bigger or smaller together (60–200%). Ctrl + and Ctrl − work too, Ctrl 0 goes back to 100%
+- The window opens where you left it, on the same screen and at the same size. Or pick Full screen under When the window opens
+- File path boxes are readable on ARCTIC and other light themes: before, they stayed black under dark text
 
 Release notes for every version are on the [Releases](https://github.com/tapatchUSA/WaveCheck/releases) page and in [release-notes/](release-notes/).
 
 ## Install
 
-1. Download **WaveCheck-Setup-1.0.8.exe** from the [latest release](https://github.com/tapatchUSA/WaveCheck/releases/latest) or from [tapatch.com](https://tapatch.com/tools/wavecheck/).
+1. Download **WaveCheck-Setup-1.0.9.exe** from the [latest release](https://github.com/tapatchUSA/WaveCheck/releases/latest) or from [tapatch.com](https://tapatch.com/tools/wavecheck/).
 2. Run it. The installer and the app come in 10 languages.
 3. Accept the Terms of Service on first launch.
 
@@ -78,6 +80,7 @@ scoop install tapatch/wavecheck
 
 | Version | Released | Installer | VirusTotal | SHA-256 |
 |---|---|---|---|---|
+| [1.0.9](https://github.com/tapatchUSA/WaveCheck/releases/tag/v1.0.9) | 2026-11-27 | [WaveCheck-Setup-1.0.9.exe](https://github.com/tapatchUSA/WaveCheck/releases/download/v1.0.9/WaveCheck-Setup-1.0.9.exe) | [0 / 68](https://www.virustotal.com/gui/file/5ffaeace044807df203522d9352b52aadac2f5baf3bfc2d81cb1d89845ce1adf/detection) | `5ffaeace044807df…` |
 | [1.0.8](https://github.com/tapatchUSA/WaveCheck/releases/tag/v1.0.8) | 2026-11-11 | [WaveCheck-Setup-1.0.8.exe](https://github.com/tapatchUSA/WaveCheck/releases/download/v1.0.8/WaveCheck-Setup-1.0.8.exe) | [0 / 69](https://www.virustotal.com/gui/file/9035329fd1c3403d449e55a2885c3cd1fa4bc88e58b152ae20926e527e147cc8/detection) | `9035329fd1c3403d…` |
 | [1.0.7](https://github.com/tapatchUSA/WaveCheck/releases/tag/v1.0.7) | 2026-11-07 | [WaveCheck-Setup-1.0.7.exe](https://github.com/tapatchUSA/WaveCheck/releases/download/v1.0.7/WaveCheck-Setup-1.0.7.exe) | [1 / 70](https://www.virustotal.com/gui/file/13c9d8f86f5769eeb3a50d541d96db3acc1d025ffe2f6613558fa9b2f8f65703/detection) | `13c9d8f86f5769ee…` |
 | [1.0.6](https://github.com/tapatchUSA/WaveCheck/releases/tag/v1.0.6) | 2026-11-07 | [WaveCheck-Setup-1.0.6.exe](https://github.com/tapatchUSA/WaveCheck/releases/download/v1.0.6/WaveCheck-Setup-1.0.6.exe) | [1 / 71](https://www.virustotal.com/gui/file/d1122e62f069da1b6828474053ae17f565b58a16e07a16e4fb208ed05fc8c8be/detection) | `d1122e62f069da1b…` |
@@ -90,11 +93,11 @@ scoop install tapatch/wavecheck
 
 ## Security
 
-Every installer is scanned on VirusTotal before release. WaveCheck 1.0.8: **0 / 69** engines flag it · [view report](https://www.virustotal.com/gui/file/9035329fd1c3403d449e55a2885c3cd1fa4bc88e58b152ae20926e527e147cc8/detection)
+Every installer is scanned on VirusTotal before release. WaveCheck 1.0.9: **0 / 68** engines flag it · [view report](https://www.virustotal.com/gui/file/5ffaeace044807df203522d9352b52aadac2f5baf3bfc2d81cb1d89845ce1adf/detection)
 
 **SHA-256**
 ```
-9035329fd1c3403d449e55a2885c3cd1fa4bc88e58b152ae20926e527e147cc8
+5ffaeace044807df203522d9352b52aadac2f5baf3bfc2d81cb1d89845ce1adf
 ```
 
 ## Built with
