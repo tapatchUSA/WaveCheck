@@ -1,0 +1,25 @@
+TAPATCH WaveCheck
+Copyright (c) 2026 TAPATCH. All rights reserved.
+
+WaveCheck is free, closed-source software. It is licensed, not sold, under the
+TAPATCH Software Terms: https://tapatch.com/terms/software/
+Those terms are the full, binding license. This file is a short summary of them;
+if the two ever differ, the Software Terms apply.
+
+In short:
+- Personal, non-commercial use is free.
+- Business, commercial or organizational use needs a separate paid license
+  (contact support@tapatch.com).
+- Anyone may share the official, unmodified installer for free, including on
+  download sites, package managers and mirrors, as long as it is not changed,
+  bundled with other software, or sold.
+- You may not copy, modify, distribute, sell or rent the software, or reverse
+  engineer, decompile or disassemble it (except where the law allows it).
+
+No source code is published. This repository holds the official installers
+(under Releases), release notes, screenshots and icons, which are covered by
+the same terms.
+
+WaveCheck also includes third-party open-source components. They belong to their
+authors and stay under their own licenses; the full list with every license
+text is at https://tapatch.com/licenses/

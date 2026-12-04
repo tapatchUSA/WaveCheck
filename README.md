@@ -106,7 +106,7 @@ Rust · egui · eframe · Symphonia · rustfft · rayon
 
 ## License
 
-Free for personal use. Business or commercial use requires a paid license (see [tapatch.com/terms](https://tapatch.com/terms/)). Full terms: [tapatch.com/terms/software](https://tapatch.com/terms/software/).
+Free for personal use. Business or commercial use requires a paid license (see [tapatch.com/terms](https://tapatch.com/terms/)). Full terms: [tapatch.com/terms/software](https://tapatch.com/terms/software/). Summary: [LICENSE](LICENSE).
 
 This repository holds the official installers and release notes.
 
