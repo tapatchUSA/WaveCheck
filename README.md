@@ -12,7 +12,7 @@
 <img src="screenshots/wavecheck-v1.0.6-home.png" alt="WaveCheck — Home" width="49%">
 </p>
 
-> Built because every 'lossless' library hides upscaled fakes — and the tools that catch them either upload your music or charge for it. WaveCheck does neither.
+> Built because most 'lossless' libraries hide a few upscaled fakes — and most tools that catch them either upload your music or charge for it. WaveCheck does neither.
 
 ## What it does
 
@@ -106,7 +106,7 @@ Rust · egui · eframe · Symphonia · rustfft · rayon
 
 ## License
 
-Free for personal use. Business or commercial use requires a paid license (see [tapatch.com/terms](https://tapatch.com/terms/)). Full terms: [tapatch.com/terms/software](https://tapatch.com/terms/software/). Summary: [LICENSE](LICENSE).
+Free for personal use. Business or commercial use needs a separate commercial license, which can't be bought online yet: email support@tapatch.com. Full terms: [tapatch.com/terms/software](https://tapatch.com/terms/software/). Summary: [LICENSE](LICENSE).
 
 This repository holds the official installers and release notes.
 
